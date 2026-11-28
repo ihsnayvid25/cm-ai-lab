@@ -67,8 +67,31 @@ Full list with cost and schedule impact: `outputs/past_due_open_rfis.csv`.
 
 Full table: `outputs/rfis_submitted_per_month.csv`.
 
+### 4. Are High-priority RFIs answered faster?
+
+*Script:* `priority_analysis.py` · *Calendar days, Void RFIs left out, Closed RFIs only (221).*
+
+**Yes, High-priority RFIs are answered faster. But they still miss their 3-day deadline most of the time.**
+
+| Priority | Closed RFIs | Average days | Median days | Allowed days | Answered on time | Still Open |
+|---|---|---|---|---|---|---|
+| High | 61 | **5.4** | 5 | 3 | 25% | 1 |
+| Medium | 120 | **9.0** | 7 | 7 | 53% | 11 |
+| Low | 40 | **11.1** | 9.5 | 10 | 60% | 5 |
+
+![Average calendar days to answer an RFI, by priority](outputs/avg_response_by_priority.png)
+
+- **The design team does put High-priority RFIs first.** On average, High RFIs are answered in 5.4 days. Medium RFIs take 9.0 days and Low RFIs take 11.1 days, so a High RFI comes back about 3.6 days sooner than a Medium one and about 5.7 days sooner than a Low one.
+- **Being faster is not the same as being on time.** High RFIs are due in 3 days, but only 15 of 61 (25%) were answered by their due date. That is the *worst* on-time rate of the three levels. Medium (53%) and Low (60%) are late less often because they allow more time.
+- **Every level averages over its allowed time.** High runs about 2.4 days over its window, Medium 2.0 days, and Low 1.1 days.
+- **Why it matters in the field:** High priority usually means work is stopped or about to stop. A typical High RFI waits 5 days instead of 3, so crews in that area wait about 2 extra days for direction. Those are the questions most likely to hold up the critical path and cut field productivity.
+- **Caveat:** these averages leave out the 17 Open RFIs (1 High, 11 Medium, 5 Low). Most of those are long overdue (see Section 2), so the real Medium and Low averages are worse than shown here.
+
+Full table: `outputs/response_time_by_priority.csv`.
+
 ## Recommended follow-up
 
 1. Escalate the 12 past-due MEP Engineer RFIs, oldest first.
 2. Check whether RFI-124 can be closed by referencing the earlier answered fire riser RFIs.
 3. Treat the Owner averages with caution because the sample is small (8 RFIs).
+4. Raise the 3-day High-priority turnaround with the design team, since only 25% of High RFIs meet it. Options: a weekly RFI call, or agreeing to a 5-day window that is realistic and enforcing it.
