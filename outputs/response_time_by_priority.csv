@@ -1,0 +1,4 @@
+priority,closed_rfis,average_days,median_days,fastest_days,slowest_days,allowed_days,pct_on_time,open_rfis
+High,61,5.4,5.0,1,15,3,24.6,1
+Medium,120,9.0,7.0,2,32,7,53.3,11
+Low,40,11.1,9.5,2,42,10,60.0,5
