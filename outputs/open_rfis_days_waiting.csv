@@ -1,0 +1,18 @@
+rfi_id,date_submitted,discipline,subject,assigned_to,priority,date_required,days_waiting
+RFI-079,2026-03-23,Electrical,Light fixture type missing in Room 213,MEP Engineer,Low,2026-04-02,221
+RFI-093,2026-04-13,Mechanical,RTU-2 curb dimension mismatch,MEP Engineer,Low,2026-04-23,200
+RFI-122,2026-05-12,Mechanical,Smoke damper access at corridor Level 2,MEP Engineer,Low,2026-05-22,171
+RFI-124,2026-05-13,Fire Protection,Fire riser room clearance,MEP Engineer,Medium,2026-05-20,170
+RFI-139,2026-05-27,Mechanical,VAV box access clearance in Room 425,MEP Engineer,Medium,2026-06-03,156
+RFI-145,2026-06-04,Mechanical,Condensate drain routing at Level 2,MEP Engineer,Medium,2026-06-11,148
+RFI-155,2026-06-15,Mechanical,Exhaust fan EF-1 location,MEP Engineer,Medium,2026-06-22,137
+RFI-158,2026-06-22,Plumbing,Sink rough-in height in Room 336,MEP Engineer,Low,2026-07-02,130
+RFI-176,2026-07-15,Mechanical,RTU-12 curb dimension mismatch,MEP Engineer,Medium,2026-07-22,107
+RFI-224,2026-09-17,Electrical,Receptacle heights in Exam 312,MEP Engineer,Medium,2026-09-24,43
+RFI-233,2026-10-02,Electrical,Receptacle heights in Exam 118,MEP Engineer,Medium,2026-10-09,28
+RFI-243,2026-10-19,Electrical,Receptacle heights in Exam 104,MEP Engineer,Low,2026-10-29,11
+RFI-245,2026-10-23,Fire Protection,Sprinkler head spacing at soffit near Room 409,MEP Engineer,Medium,2026-10-30,7
+RFI-246,2026-10-26,Plumbing,Medical gas outlet count in Exam 405,MEP Engineer,Medium,2026-11-02,4
+RFI-248,2026-10-26,Architectural,Window sill height in Room 334,Architect,High,2026-10-29,4
+RFI-249,2026-10-28,Fire Protection,Sprinkler main routing conflict at Level 4,MEP Engineer,Medium,2026-11-04,2
+RFI-250,2026-10-28,Mechanical,Condensate drain routing at Level 4,MEP Engineer,Medium,2026-11-04,2
